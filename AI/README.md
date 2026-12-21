@@ -89,6 +89,10 @@
 - https://opencompass.org.cn/home
 - https://github.com/open-compass/opencompass
 
+## 调试
+
+- https://github.com/sai2fast/zword
+
 ##
 
 - https://gallery.arenaofbias.icu/
