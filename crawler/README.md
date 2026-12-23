@@ -4,6 +4,7 @@
 - https://github.com/VeNoMouS/cloudscraper.git
 - https://github.com/MetaAgentX/OpenCaptchaWorld
 - https://github.com/MetaAgentX/NextGen-CAPTCHAs
+- https://github.com/SnailSploit/Captch-Solver
 
 
 ### 🧭 先看全景：从哪里找“全量清单”
