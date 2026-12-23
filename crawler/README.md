@@ -1,6 +1,7 @@
 - https://github.com/D4Vinci/Scrapling
 - https://github.com/cutetailbud/ruyijs
 - https://github.com/h4ckf0r0day/obscura
+- https://github.com/VeNoMouS/cloudscraper.git
 
 
 ### 🧭 先看全景：从哪里找“全量清单”
