@@ -6,4 +6,6 @@
 - https://github.com/hacksider/Deep-Live-Cam
 - https://github.com/DeepakWorld/Duix-Reface
 - https://github.com/yj-xj/face
+- https://github.com/lipku/LiveTalking
+- https://github.com/locraftapp/locavatar
 
