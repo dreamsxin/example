@@ -8,4 +8,5 @@
 - https://github.com/yj-xj/face
 - https://github.com/lipku/LiveTalking
 - https://github.com/locraftapp/locavatar
+- https://github.com/datascale-ai/opentalking
 
