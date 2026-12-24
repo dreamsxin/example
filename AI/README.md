@@ -97,3 +97,9 @@
 
 - https://gallery.arenaofbias.icu/
 - https://github.com/wsnxxxs/arenaofbias
+
+## 生成
+
+- https://github.com/locraftapp/locavatar
+- https://civitai.com/
+- https://huggingface.co/
